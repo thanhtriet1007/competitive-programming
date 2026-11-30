@@ -1,0 +1,26 @@
+# Compiled binaries & executables
+*.exe
+*.out
+*.o
+*.obj
+*.bin
+
+# Input / Output files
+*.in
+*.inp
+input*.txt
+output*.txt
+inp*.txt
+out*.txt
+in.txt
+out.txt
+
+# Temp / Runner files
+tempCodeRunnerFile.*
+*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
